@@ -54,7 +54,9 @@ The only issue with this system, is that you have to update it yourself when peo
 Head to your `ModInitializer` class.
 You should replace what I named mine, with what you named yours:
 
-`public static MODIDSupporterSystem util = new MODIDSupporterSystem();`
+```JAVA
+public static MODIDSupporterSystem util = new MODIDSupporterSystem();
+```
 
 Then in your `onInitialize`:
 ```JAVA
