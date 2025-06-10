@@ -1,7 +1,5 @@
 ## Supporter System
 
----
-> This feature only works on the 1.21.5 version currently!
 
 So you want to add a custom supporter system to your mod?
 First, you need to make a custom class. I would recommend calling it something like `MODIDSupporterSystem`, but that is up to you.
