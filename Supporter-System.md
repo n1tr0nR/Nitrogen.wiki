@@ -72,7 +72,7 @@ If you want to lock the mod to only your supporters, add this to your `ClientMod
 @Override
 public void onInitializeClient() {
     ClientTickEvents.END_CLIENT_TICK.register(client -> {
-        if (client.player != null && Nitrogen.util.requiredSupporter() && Nitrogen.util.isPlayerSupporter(client.player)){
+        if (client.player != null && Nitrogen.util.requiredSupporter() && !Nitrogen.util.isPlayerSupporter(client.player)){
             throw new RuntimeException("MESSAGE");
         }
     });
